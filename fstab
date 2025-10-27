@@ -1,0 +1,19 @@
+UUID=78832b9b-f6f0-42c1-a08d-a0261dee223e /media/nfs1    xfs   defaults 0 0
+UUID=75d456cf-1501-4f6e-a355-862f9f981463 /media/nfs2    xfs   defaults 0 0
+UUID=0de66528-2ec3-4b17-bf9b-4455d41398c3 /media/samba1  xfs   defaults 0 0
+UUID=02eb66df-561a-4169-a4ce-8f9e49c775a7 /media/samba2  xfs   defaults 0 0
+UUID=08d1df85-2705-417c-ac27-ac05fe01311a /media/samba3  xfs   defaults 0 0
+/dev/starwars/vader /media/vader xfs defaults 0 0
+#
+# /etc/fstab
+# Created by anaconda on Wed Aug 20 18:54:57 2025
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk/'.
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info.
+#
+# After editing this file, run 'systemctl daemon-reload' to update systemd
+# units generated from this file.
+#
+/dev/mapper/rl-root     /                       xfs     defaults        0 0
+UUID=b01239cc-e93d-4aa2-90a2-4a0beebc9e72 /boot                   xfs     defaults        0 0
+/dev/mapper/rl-swap     none                    swap    defaults        0 0
